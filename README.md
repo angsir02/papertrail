@@ -84,8 +84,8 @@ python run.py          # 或双击 启动PaperTrail.bat（Windows）
 | Vercel AI SDK | 直连 OpenAI 兼容接口 | 少一层抽象，方便看清 prompt 与 token |
 | Next.js | FastAPI + 原生 HTML/JS | 不用 npm，不用构建，改完刷新就生效 |
 
-**关于 Milvus**：本机有，但没用。个人规模下把 1400 个 chunk 的稠密向量读进内存做
-`矩阵 × 查询向量` 的精确检索是毫秒级，还没有索引同步、版本、端口这些运维成本。
+**关于 Milvus**：本机有，但没用。个人规模下把 2228 个 chunk 的稠密向量读进内存做
+`矩阵 × 查询向量` 的精确检索是毫秒级（实测 0.21ms），还没有索引同步、版本、端口这些运维成本。
 什么时候该换 Milvus：单库超过约 10 万 chunk，或者要多人共享。这个判断有实测数据支撑，
 见 `docs/实测报告.md`。
 
@@ -111,9 +111,18 @@ papertrail/
 ├─ api/app.py           FastAPI 路由
 ├─ web/                 前端（index.html + app.js + style.css，零依赖）
 ├─ scripts/
-│   ├─ import_zotero.py 批量入库
-│   └─ eval_retrieval.py 评估
-└─ eval/                30+ 道测试题与评估报告
+│   ├─ import_zotero.py     批量入库
+│   ├─ eval_retrieval.py    检索/拒答评估
+│   ├─ selftest.py          端到端自检（登录→问答→卡片）
+│   ├─ _verify_bgem3.py     验证手工实现的稠密+稀疏
+│   ├─ _bench_embed.py      编码吞吐 / 显存
+│   ├─ _bench_rerank.py     精排吞吐
+│   ├─ _bench_index.py      索引装载与检索耗时、磁盘占用
+│   ├─ _exp_fusion.py       融合权重对比
+│   ├─ _exp_lang.py         中英提问差异
+│   └─ _exp_rerank.py       精排候选数对比
+├─ docs/实测报告.md      所有实测数字与踩坑记录
+└─ eval/                34 道测试题 + 评估结果
 ```
 
 ---
@@ -130,12 +139,17 @@ papertrail/
                 │
              RRF 融合（k=60）
                 │
-        前 12 条 → bge-reranker-large
+         按融合分取前 6 条
+                │
+         bge-reranker-large 重排（只重排这 6 条，不换候选）
                 │
         top-6 证据 → GLM 生成（带 [Sn] 角标）
                 │
         服务端校验角标 → 映射真实 chunk / 页码
 ```
+
+> 中英跨语言时跳过稀疏那一路，直接走向量（原因见实测报告 4.3）。
+> 精排候选数取 6 而不是 12，也是实测结论：候选越多 MRR 反而越低（4.4）。
 
 关键设计：
 
@@ -149,7 +163,7 @@ papertrail/
 ## 6. 评估
 
 ```bash
-# 三种检索模式对比 + 拒答阈值校准
+# 检索模式对比（单篇 + 跨文档）+ 拒答阈值校准
 python scripts/eval_retrieval.py --modes auto,dense --scope both
 
 # 再用 LLM 真答 10 道，检查答案和引用页码
@@ -209,10 +223,10 @@ LLM 答案质量：10 道人工核对 **9/10**，拒答题 2/2 都拒了。
 
 | 变量 | 默认 | 说明 |
 |---|---|---|
-| `MYSQL_*` | root/123456@papertrail | 数据库 |
-| `LLM_BASE_URL` / `LLM_API_KEY` | 国家超算中心 | OpenAI 兼容 |
+| `MYSQL_*` | 见 `.env.example` | 数据库连接 |
+| `LLM_BASE_URL` / `LLM_API_KEY` | 无（必填） | 任何 OpenAI 兼容接口 |
 | `LLM_THINKING` | 0 | **关闭思维链**。开着时 `reasoning_content` 会吃掉全部 `max_tokens`，`content` 返回空 |
-| `EMBED_MODEL_PATH` | 本机 bge-m3 | 不可用时会报错退出 |
+| `EMBED_MODEL_PATH` | 无（必填） | 指向 bge-m3 目录，不可用时会报错退出 |
 | `CHUNK_TOKENS` / `CHUNK_OVERLAP` | 420 / 80 | 分块参数，有评估数据支撑 |
 | `TOP_K` / `CANDIDATE_K` | 6 / 24 | 最终证据数 / 召回候选数 |
 | `RERANK_TOP_N` | 6 | 只精排最终这几条（重排约 0.5s/条，更多候选反而更差） |
