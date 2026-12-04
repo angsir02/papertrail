@@ -1,0 +1,5982 @@
+{
+ "generated_at": "2026-12-03 19:44:22",
+ "index": {
+  "chunks": 2228,
+  "documents": 21,
+  "dense_matrix_mb": 8.7,
+  "sparse_pairs": 341681,
+  "vocab_terms": 16426,
+  "reranker_ready": true,
+  "gpu_mem_gb": 2.1
+ },
+ "top_k": 5,
+ "runs": [
+  {
+   "scope": "single",
+   "summary": {
+    "auto": {
+     "answerable": 27,
+     "recall@5": 0.963,
+     "mrr": 0.8642,
+     "avg_seconds": 4.636
+    },
+    "dense": {
+     "answerable": 27,
+     "recall@5": 0.963,
+     "mrr": 0.7438,
+     "avg_seconds": 0.038
+    }
+   },
+   "abstain": null,
+   "questions": [
+    {
+     "id": "q01",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "为什么点积注意力里要把点积除以根号 dk？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.465,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         6
+        ]
+       ],
+       "elapsed": 5.332,
+       "chunk_ids": [
+        "299b398e-f08a-47d0-b93a-cc0a2a656209",
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "a949217c-1566-448d-8cb0-1b848b55772e",
+        "c738595f-4d9c-4d06-8735-b963a55c981d"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6008,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         3
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2",
+        "299b398e-f08a-47d0-b93a-cc0a2a656209",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "a949217c-1566-448d-8cb0-1b848b55772e",
+        "8f31b0cb-849d-4641-8d3f-fb6dc5b511ae"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "Transformer base 模型用了多少个注意力头？",
+     "gold_pages": [
+      5
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9278,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         3
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         2
+        ]
+       ],
+       "elapsed": 4.651,
+       "chunk_ids": [
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "2761da49-337a-4390-b8e5-49e19871f9a5",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "7e407808-c904-4838-b7f9-227137bb7c54"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6333,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         2
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         3
+        ]
+       ],
+       "elapsed": 0.034,
+       "chunk_ids": [
+        "7e407808-c904-4838-b7f9-227137bb7c54",
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "2761da49-337a-4390-b8e5-49e19871f9a5"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "type": "precise",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "Transformer (big) 在 WMT 2014 英德翻译上 BLEU 是多少？",
+     "gold_pages": [
+      1,
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9984,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         10
+        ]
+       ],
+       "elapsed": 4.673,
+       "chunk_ids": [
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "f9516804-9cc7-4c17-9897-ac03d0e1188b"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6858,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         10
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "3979c0ba-bea3-4755-bb9d-4741c1920948"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "type": "precise",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "编码器和解码器各堆叠了多少层？",
+     "gold_pages": [
+      3
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9556,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         3
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         6
+        ]
+       ],
+       "elapsed": 4.67,
+       "chunk_ids": [
+        "2761da49-337a-4390-b8e5-49e19871f9a5",
+        "8889e526-655f-4900-b651-601ca4b6df0c",
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "7bf177b3-e3c1-4176-a9d8-a41697ceebf3"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6088,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         3
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         6
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "2761da49-337a-4390-b8e5-49e19871f9a5",
+        "8889e526-655f-4900-b651-601ca4b6df0c",
+        "7bf177b3-e3c1-4176-a9d8-a41697ceebf3",
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "训练用了什么优化器和学习率调度策略？",
+     "gold_pages": [
+      7
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.8963,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ]
+       ],
+       "elapsed": 4.51,
+       "chunk_ids": [
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "86b449db-5986-49f9-b65f-3a7ad4d7600a",
+        "a949217c-1566-448d-8cb0-1b848b55772e",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6118,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         10
+        ]
+       ],
+       "elapsed": 0.026,
+       "chunk_ids": [
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "86b449db-5986-49f9-b65f-3a7ad4d7600a",
+        "f9516804-9cc7-4c17-9897-ac03d0e1188b"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "type": "multi",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "为什么要加位置编码，又为什么选正弦余弦函数？",
+     "gold_pages": [
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.1307,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         6
+        ],
+        [
+         "Attention Is All You Nee",
+         6
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         2
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ]
+       ],
+       "elapsed": 4.532,
+       "chunk_ids": [
+        "7bf177b3-e3c1-4176-a9d8-a41697ceebf3",
+        "c738595f-4d9c-4d06-8735-b963a55c981d",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "4921b003-d2a2-484d-90e9-007189656539",
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.4972,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         6
+        ],
+        [
+         "Attention Is All You Nee",
+         6
+        ],
+        [
+         "Attention Is All You Nee",
+         2
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "c738595f-4d9c-4d06-8735-b963a55c981d",
+        "7bf177b3-e3c1-4176-a9d8-a41697ceebf3",
+        "4921b003-d2a2-484d-90e9-007189656539",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "type": "unanswerable",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "这个模型在中英翻译任务上的 BLEU 分数是多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.977,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         10
+        ]
+       ],
+       "elapsed": 4.671,
+       "chunk_ids": [
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "3979c0ba-bea3-4755-bb9d-4741c1920948"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.6761,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         10
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "3979c0ba-bea3-4755-bb9d-4741c1920948"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "type": "unanswerable",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "训练整个模型一共花了多少美元？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.021,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ]
+       ],
+       "elapsed": 4.527,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "b4fd6c97-69eb-4702-987e-1b486f2b5a36"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5895,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "86b449db-5986-49f9-b65f-3a7ad4d7600a",
+        "b4fd6c97-69eb-4702-987e-1b486f2b5a36"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "type": "multi",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 的两个预训练目标分别是什么？",
+     "gold_pages": [
+      2
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.9783,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         1
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ]
+       ],
+       "elapsed": 4.646,
+       "chunk_ids": [
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "c1673e88-87af-40ea-b165-dc89bd8066d1",
+        "f457f055-f332-484a-8c90-1126fa74268a",
+        "261add2c-a2e4-43b9-b953-9e284d7182f5"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.6229,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d",
+        "f457f055-f332-484a-8c90-1126fa74268a",
+        "c1673e88-87af-40ea-b165-dc89bd8066d1",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "type": "precise",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "MLM 预训练时被 mask 的 token 比例是多少？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9907,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         12
+        ],
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ]
+       ],
+       "elapsed": 4.533,
+       "chunk_ids": [
+        "799e6106-c96d-4635-8ed4-adf59b4ebc75",
+        "fe8feddc-9ea0-4ab7-8d9f-2fcb46795708",
+        "257aeb31-d682-43d4-a817-45a44858ea77",
+        "86f9758b-e83c-4594-acdf-26885183e85d",
+        "de9c9d25-2aa2-4ff5-a6f1-aaed848cc1a6"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.5869,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ],
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "799e6106-c96d-4635-8ed4-adf59b4ebc75",
+        "fe8feddc-9ea0-4ab7-8d9f-2fcb46795708",
+        "de9c9d25-2aa2-4ff5-a6f1-aaed848cc1a6",
+        "86f9758b-e83c-4594-acdf-26885183e85d",
+        "6f81e2b0-a092-428b-b3c3-2bcdf14e5c0f"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "type": "single",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 的输入表示由哪几部分 embedding 相加而成？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9674,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ]
+       ],
+       "elapsed": 4.668,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "63ae14e1-3cca-49a0-9240-f8dd764fb681",
+        "ddd9c241-31c8-47ef-ae09-dda20b3a5ee0",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.7057,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "63ae14e1-3cca-49a0-9240-f8dd764fb681",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "ddd9c241-31c8-47ef-ae09-dda20b3a5ee0"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "type": "unanswerable",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 在代码生成任务上的 pass@1 是多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.066,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         14
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 4.684,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "e46fa4c5-af9d-42a7-bbd1-0c16f35fb00b",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "7d2dbb31-0347-4b63-9076-122f19f88c29"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5951,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         14
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "e46fa4c5-af9d-42a7-bbd1-0c16f35fb00b",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "c1673e88-87af-40ea-b165-dc89bd8066d1",
+        "7d2dbb31-0347-4b63-9076-122f19f88c29"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "type": "multi",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 有多少参数，训练用了多少 token？",
+     "gold_pages": [
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9955,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         9
+        ],
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "Language Models are Few-",
+         22
+        ],
+        [
+         "Language Models are Few-",
+         21
+        ]
+       ],
+       "elapsed": 4.686,
+       "chunk_ids": [
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7",
+        "2dc3185c-baf4-4700-ad9a-deede864804c",
+        "b7212cb4-6f03-47da-941a-bbf6fc9aa60f",
+        "a8f10471-fbea-41de-b03c-bb75a4577154",
+        "75078841-9a60-4fca-9e40-9357db6d72c2"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6423,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "Language Models are Few-",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         19
+        ],
+        [
+         "Language Models are Few-",
+         21
+        ],
+        [
+         "Language Models are Few-",
+         9
+        ]
+       ],
+       "elapsed": 0.03,
+       "chunk_ids": [
+        "b7212cb4-6f03-47da-941a-bbf6fc9aa60f",
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7",
+        "443679ca-4506-4850-a4a4-d05ba8c85c4b",
+        "75078841-9a60-4fca-9e40-9357db6d72c2",
+        "2dc3185c-baf4-4700-ad9a-deede864804c"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "type": "single",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 在 TriviaQA 上的少样本表现如何？",
+     "gold_pages": [
+      5,
+      10,
+      13,
+      14,
+      45,
+      59,
+      63,
+      70
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.995,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         14
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         18
+        ]
+       ],
+       "elapsed": 4.707,
+       "chunk_ids": [
+        "864b5388-7025-4aa6-b40c-e98568aea9eb",
+        "5984831b-b1b5-43a3-a392-36210f891ced",
+        "083830bb-63ff-46eb-be01-7869ec21205b",
+        "6e257c0b-4383-4386-a241-7b344e280c58",
+        "4845b3e0-543b-411b-b58d-d496a882b877"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.7224,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         14
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         18
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "864b5388-7025-4aa6-b40c-e98568aea9eb",
+        "5984831b-b1b5-43a3-a392-36210f891ced",
+        "083830bb-63ff-46eb-be01-7869ec21205b",
+        "6e257c0b-4383-4386-a241-7b344e280c58",
+        "b1cf4fa9-1dfa-4a18-915f-63d7ad6cffc5"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "type": "unanswerable",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 训练时用了多少张 A100 显卡？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0302,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         39
+        ],
+        [
+         "Language Models are Few-",
+         23
+        ],
+        [
+         "Language Models are Few-",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         21
+        ],
+        [
+         "Language Models are Few-",
+         22
+        ]
+       ],
+       "elapsed": 4.709,
+       "chunk_ids": [
+        "3c9bb1f5-326c-48fd-b530-3a3c1d253062",
+        "521bb6c5-e689-4dbd-aa3c-41e09f9b19a7",
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7",
+        "75078841-9a60-4fca-9e40-9357db6d72c2",
+        "a8f10471-fbea-41de-b03c-bb75a4577154"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5851,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         23
+        ],
+        [
+         "Language Models are Few-",
+         22
+        ],
+        [
+         "Language Models are Few-",
+         19
+        ],
+        [
+         "Language Models are Few-",
+         21
+        ],
+        [
+         "Language Models are Few-",
+         8
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "521bb6c5-e689-4dbd-aa3c-41e09f9b19a7",
+        "a8f10471-fbea-41de-b03c-bb75a4577154",
+        "443679ca-4506-4850-a4a4-d05ba8c85c4b",
+        "75078841-9a60-4fca-9e40-9357db6d72c2",
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "type": "multi",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "LoRA 的核心思想是什么，它怎么减少可训练参数？",
+     "gold_pages": [
+      1,
+      2,
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9371,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ]
+       ],
+       "elapsed": 4.694,
+       "chunk_ids": [
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "c4544326-1c3b-4eb4-b873-d908ec785c45",
+        "79fdb6b9-dfbc-4e5e-aada-8556dab669ca",
+        "c315f139-4135-4c01-8348-e4d80c6fc098",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6336,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ]
+       ],
+       "elapsed": 0.026,
+       "chunk_ids": [
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "b207027f-96d1-4813-9439-8fba902eb604",
+        "c315f139-4135-4c01-8348-e4d80c6fc098",
+        "c4544326-1c3b-4eb4-b873-d908ec785c45"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "type": "single",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "实验中 LoRA 的秩 r 取多少，对效果有什么影响？",
+     "gold_pages": [
+      10,
+      11,
+      23,
+      26
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.8725,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         10
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ]
+       ],
+       "elapsed": 4.707,
+       "chunk_ids": [
+        "be722784-4bec-4aa3-946b-04b8e0edcd12",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb",
+        "b207027f-96d1-4813-9439-8fba902eb604"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6021,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         10
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         19
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "be722784-4bec-4aa3-946b-04b8e0edcd12",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "08ce5018-823d-45b1-bb08-bbcad57b590a",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "type": "precise",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "相比全量微调，LoRA 把显存需求降低了多少？",
+     "gold_pages": [
+      1
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9509,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ]
+       ],
+       "elapsed": 4.707,
+       "chunk_ids": [
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "b207027f-96d1-4813-9439-8fba902eb604",
+        "c4544326-1c3b-4eb4-b873-d908ec785c45",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.5969,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "c4544326-1c3b-4eb4-b873-d908ec785c45",
+        "b207027f-96d1-4813-9439-8fba902eb604",
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "type": "unanswerable",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "LoRA 在图像分割任务上的 mIoU 提升多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0048,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         20
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ]
+       ],
+       "elapsed": 4.707,
+       "chunk_ids": [
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b207027f-96d1-4813-9439-8fba902eb604",
+        "484994e2-4e6c-4a95-9c45-0564dca360e0",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb",
+        "18e7fefc-14bb-4d41-bc87-be6021c16391"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5516,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         20
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ]
+       ],
+       "elapsed": 0.052,
+       "chunk_ids": [
+        "484994e2-4e6c-4a95-9c45-0564dca360e0",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "79fdb6b9-dfbc-4e5e-aada-8556dab669ca",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "type": "multi",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG 由哪两个组件构成，它们怎么配合？",
+     "gold_pages": [
+      2,
+      3,
+      19
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.8013,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         9
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ]
+       ],
+       "elapsed": 4.365,
+       "chunk_ids": [
+        "4441f095-4ada-427d-a3a1-6e466dae5a5b",
+        "aeb1ac9f-4639-4be4-b58e-2b84b3466dc4",
+        "87320eb4-0f5d-4c2c-b09e-8fc85452b513",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "e0a66696-a1f1-42e0-a5fc-af0bfbbaa6f8"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 4,
+       "top_score": 0.5346,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         9
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ]
+       ],
+       "elapsed": 0.023,
+       "chunk_ids": [
+        "e0a66696-a1f1-42e0-a5fc-af0bfbbaa6f8",
+        "4441f095-4ada-427d-a3a1-6e466dae5a5b",
+        "87320eb4-0f5d-4c2c-b09e-8fc85452b513",
+        "aeb1ac9f-4639-4be4-b58e-2b84b3466dc4",
+        "8be593d0-d474-4722-8e16-1b618fdcde16"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q21",
+     "type": "precise",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG-Sequence 和 RAG-Token 的区别是什么？",
+     "gold_pages": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      17
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9747,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ]
+       ],
+       "elapsed": 4.71,
+       "chunk_ids": [
+        "229a8e26-c060-40ae-a07f-a709327d1f6c",
+        "befef59e-2743-4199-9dcd-7342305905fc",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "22381c2e-5f3a-456e-8a4d-f89fd29b9f23",
+        "aeb1ac9f-4639-4be4-b58e-2b84b3466dc4"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.616,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "229a8e26-c060-40ae-a07f-a709327d1f6c",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "befef59e-2743-4199-9dcd-7342305905fc",
+        "22381c2e-5f3a-456e-8a4d-f89fd29b9f23",
+        "aeb1ac9f-4639-4be4-b58e-2b84b3466dc4"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q22",
+     "type": "single",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG 在 Natural Questions 上取得什么结果？",
+     "gold_pages": [
+      2,
+      3,
+      4,
+      5,
+      12,
+      18,
+      19
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.4188,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         8
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "8be593d0-d474-4722-8e16-1b618fdcde16",
+        "87320eb4-0f5d-4c2c-b09e-8fc85452b513",
+        "6f7f5fa7-79d0-4cbc-a8ac-342d8aae02ca",
+        "18e26d11-6026-457b-94ee-52245dc247ac",
+        "e8909767-82e4-4669-b3d1-92534c4b58ce"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.5895,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         8
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         7
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "6f7f5fa7-79d0-4cbc-a8ac-342d8aae02ca",
+        "8be593d0-d474-4722-8e16-1b618fdcde16",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "18e26d11-6026-457b-94ee-52245dc247ac",
+        "87320eb4-0f5d-4c2c-b09e-8fc85452b513"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q23",
+     "type": "multi",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "思维链提示是什么，在哪个基准上提升了效果？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      18,
+      19,
+      20,
+      25,
+      27
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9501,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         16
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         1
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         20
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         4
+        ]
+       ],
+       "elapsed": 4.708,
+       "chunk_ids": [
+        "b5e253d0-c339-4877-89e8-8c56c7d3ce9e",
+        "b917f2ae-3cb5-40d9-9cf8-3d129c5000c3",
+        "f74b5681-978f-493d-b401-e84af98500f0",
+        "fc8cf072-a510-48fc-9442-7bd3b4ba2a2b",
+        "c79f5d52-b2cd-4811-b55a-276c8dd07514"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.547,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         16
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         1
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         20
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "f74b5681-978f-493d-b401-e84af98500f0",
+        "b5e253d0-c339-4877-89e8-8c56c7d3ce9e",
+        "b917f2ae-3cb5-40d9-9cf8-3d129c5000c3",
+        "fc8cf072-a510-48fc-9442-7bd3b4ba2a2b",
+        "45da7b42-f457-48d5-87d0-320f15e5493e"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q24",
+     "type": "precise",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "CoT 在哪个模型规模上才开始显现效果？",
+     "gold_pages": [
+      4,
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.3367,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         21
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         9
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         8
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         4
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ]
+       ],
+       "elapsed": 4.546,
+       "chunk_ids": [
+        "0e480445-a578-4519-af01-3f9eea8ba299",
+        "1cb09560-3267-42df-9264-12046b1c1fb0",
+        "d3271676-76df-4f78-a1a3-cac3f120d5a8",
+        "c79f5d52-b2cd-4811-b55a-276c8dd07514",
+        "aab595fd-4a54-4241-878e-8bc021bc1964"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.4809,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         21
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         4
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         8
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         18
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "0e480445-a578-4519-af01-3f9eea8ba299",
+        "aab595fd-4a54-4241-878e-8bc021bc1964",
+        "c79f5d52-b2cd-4811-b55a-276c8dd07514",
+        "d3271676-76df-4f78-a1a3-cac3f120d5a8",
+        "23d575f7-c266-41a6-ba46-4c5b8e54febb"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q25",
+     "type": "unanswerable",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "CoT 在语音识别任务上的词错误率降低多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0014,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         21
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         8
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "0e480445-a578-4519-af01-3f9eea8ba299",
+        "d3271676-76df-4f78-a1a3-cac3f120d5a8",
+        "aab595fd-4a54-4241-878e-8bc021bc1964",
+        "5e3b1d93-c569-496e-ab8f-def104afe641",
+        "45da7b42-f457-48d5-87d0-320f15e5493e"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.4955,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         8
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         21
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         2
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "d3271676-76df-4f78-a1a3-cac3f120d5a8",
+        "5e3b1d93-c569-496e-ab8f-def104afe641",
+        "0e480445-a578-4519-af01-3f9eea8ba299",
+        "aab595fd-4a54-4241-878e-8bc021bc1964",
+        "45da7b42-f457-48d5-87d0-320f15e5493e"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q26",
+     "type": "multi",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 怎么把推理和行动结合起来？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      26,
+      27,
+      32,
+      33
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9615,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         2
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ]
+       ],
+       "elapsed": 4.683,
+       "chunk_ids": [
+        "e7a745aa-7263-465d-af44-169ed2524e32",
+        "e46d8286-1af5-463b-807b-4ad53984eef4",
+        "aeb2e694-b5f4-4d5c-a77a-9afa771e7baa",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6839,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         2
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "e7a745aa-7263-465d-af44-169ed2524e32",
+        "e46d8286-1af5-463b-807b-4ad53984eef4",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "aeb2e694-b5f4-4d5c-a77a-9afa771e7baa",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q27",
+     "type": "precise",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 在哪些任务上做了评测？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      7,
+      12,
+      14,
+      15
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9939,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         10
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ]
+       ],
+       "elapsed": 4.504,
+       "chunk_ids": [
+        "174e310f-7531-4bc3-b3cb-6c94c90e3dc6",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "6f6822f4-fbc3-455e-849d-dc1a9630a849",
+        "640fb8a4-0659-471c-8982-29185c947559"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6282,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         10
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "6f6822f4-fbc3-455e-849d-dc1a9630a849",
+        "174e310f-7531-4bc3-b3cb-6c94c90e3dc6",
+        "640fb8a4-0659-471c-8982-29185c947559",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q28",
+     "type": "unanswerable",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 训练时用了多少张 TPU？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0378,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         8
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         6
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "640fb8a4-0659-471c-8982-29185c947559",
+        "12ad0a96-0ac9-4874-a449-08d009008716",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "e7a745aa-7263-465d-af44-169ed2524e32",
+        "f5c2e094-1b36-4c9d-8f5c-dfabe72a4d99"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5633,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         6
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         14
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "640fb8a4-0659-471c-8982-29185c947559",
+        "f5c2e094-1b36-4c9d-8f5c-dfabe72a4d99",
+        "052fcc5f-7e68-4ed6-bc10-04ba403cd601",
+        "e7a745aa-7263-465d-af44-169ed2524e32"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q29",
+     "type": "multi",
+     "doc": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "doc_id": "02bdf301-770e-4815-a82b-451f8dd34ab0",
+     "question": "QLoRA 的三个关键创新是什么？",
+     "gold_pages": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9316,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         6
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ]
+       ],
+       "elapsed": 4.503,
+       "chunk_ids": [
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "350bbf78-b3d4-48f1-b7b9-6f1730514df3",
+        "a2687fcb-74d4-4bbc-8b21-19c2cef99b5e",
+        "be210107-4608-46cb-8819-b4457594fc6d"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.5557,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         5
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         6
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "a2687fcb-74d4-4bbc-8b21-19c2cef99b5e",
+        "3ceb0657-282d-4001-b0d1-3bafa9b874e3",
+        "350bbf78-b3d4-48f1-b7b9-6f1730514df3"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q30",
+     "type": "single",
+     "doc": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "doc_id": "02bdf301-770e-4815-a82b-451f8dd34ab0",
+     "question": "Guanaco 模型的表现如何？",
+     "gold_pages": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      25,
+      26
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9363,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         9
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         13
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ]
+       ],
+       "elapsed": 4.684,
+       "chunk_ids": [
+        "669d2ad7-180d-46cd-b26d-67fce69716f5",
+        "ad1c1519-d6af-4d26-984d-b5b0d426694c",
+        "850c9728-f3a6-41eb-8cc7-aa0795d97d53",
+        "9d193e3e-82d5-4c65-a64f-e006ff8ec981",
+        "6d284cac-2769-4ec0-b5cc-fa1100b0f031"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6422,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         9
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         13
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         11
+        ]
+       ],
+       "elapsed": 0.031,
+       "chunk_ids": [
+        "6d284cac-2769-4ec0-b5cc-fa1100b0f031",
+        "669d2ad7-180d-46cd-b26d-67fce69716f5",
+        "850c9728-f3a6-41eb-8cc7-aa0795d97d53",
+        "ad1c1519-d6af-4d26-984d-b5b0d426694c",
+        "94b54da0-8a4d-4d9a-b1c6-227f26b9cc92"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "doc": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+     "doc_id": "96b39bb1-c512-486b-a52b-9741639ec235",
+     "question": "这篇综述把 RAG 的发展分成哪几个范式？",
+     "gold_pages": [
+      1,
+      2,
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9154,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ]
+       ],
+       "elapsed": 4.167,
+       "chunk_ids": [
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "087e2448-dec7-46e0-997c-db61cf0b2670",
+        "c16ccf81-7898-435d-91c2-51fc9e43ea41",
+        "795b79bf-2f09-4434-a41f-beed078066ab",
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6593,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "087e2448-dec7-46e0-997c-db61cf0b2670",
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "c16ccf81-7898-435d-91c2-51fc9e43ea41",
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb",
+        "795b79bf-2f09-4434-a41f-beed078066ab"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q32",
+     "type": "single",
+     "doc": "Mixtral of Experts",
+     "doc_id": "1b2775b4-46e4-4d6a-890f-2b9cfd0f945b",
+     "question": "Mixtral 每个 token 激活多少参数？",
+     "gold_pages": [
+      1,
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9879,
+       "doc_pages": [
+        [
+         "Mixtral of Experts",
+         8
+        ],
+        [
+         "Mixtral of Experts",
+         4
+        ],
+        [
+         "Mixtral of Experts",
+         1
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ]
+       ],
+       "elapsed": 4.502,
+       "chunk_ids": [
+        "ae126766-901a-4e34-a050-db6ebbf75780",
+        "3d7bc5c3-35ab-4d4d-8c88-71ce898887e0",
+        "87744c8d-93a5-441c-8f27-843fad41acee",
+        "035d39c2-d334-40b9-995a-0f360cc6807f",
+        "8c243576-ed07-407c-84fe-69b39b0059a5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6078,
+       "doc_pages": [
+        [
+         "Mixtral of Experts",
+         8
+        ],
+        [
+         "Mixtral of Experts",
+         1
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ],
+        [
+         "Mixtral of Experts",
+         3
+        ],
+        [
+         "Mixtral of Experts",
+         4
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "ae126766-901a-4e34-a050-db6ebbf75780",
+        "87744c8d-93a5-441c-8f27-843fad41acee",
+        "8c243576-ed07-407c-84fe-69b39b0059a5",
+        "e0d25622-7d04-4573-a173-d130b5d90135",
+        "3d7bc5c3-35ab-4d4d-8c88-71ce898887e0"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q33",
+     "type": "single",
+     "doc": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+     "doc_id": "3d402951-69a1-42ef-b600-3af8e626f606",
+     "question": "Toolformer 让模型学会使用哪几类工具？",
+     "gold_pages": [
+      1,
+      4,
+      5,
+      6,
+      8,
+      15
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9978,
+       "doc_pages": [
+        [
+         "Toolformer: Language Mod",
+         1
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ],
+        [
+         "Toolformer: Language Mod",
+         10
+        ],
+        [
+         "Toolformer: Language Mod",
+         8
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ]
+       ],
+       "elapsed": 4.686,
+       "chunk_ids": [
+        "c64f3d12-d4f0-41a5-9f65-4c7081b5601f",
+        "c06c7a8c-baa5-4328-8314-d364c338479f",
+        "cc801071-6dd3-4600-938e-b22a83d7727a",
+        "3694e0ad-1b8b-4d82-b668-3c2bc407aba7",
+        "df1559dc-2cd1-4cb6-841b-be831da8d2be"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.673,
+       "doc_pages": [
+        [
+         "Toolformer: Language Mod",
+         10
+        ],
+        [
+         "Toolformer: Language Mod",
+         2
+        ],
+        [
+         "Toolformer: Language Mod",
+         1
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "cc801071-6dd3-4600-938e-b22a83d7727a",
+        "9ab2ba3d-5942-4d1a-b8fb-81cc6d2ac984",
+        "c64f3d12-d4f0-41a5-9f65-4c7081b5601f",
+        "df1559dc-2cd1-4cb6-841b-be831da8d2be",
+        "c06c7a8c-baa5-4328-8314-d364c338479f"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q34",
+     "type": "multi",
+     "doc": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+     "doc_id": "2db3278e-7eb9-48d8-85f8-a8d05f924121",
+     "question": "思维树方法相比思维链做了什么改进？",
+     "gold_pages": [
+      1,
+      2,
+      3
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.1571,
+       "doc_pages": [
+        [
+         "Tree of Thoughts: Delibe",
+         1
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         12
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         9
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         3
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         2
+        ]
+       ],
+       "elapsed": 4.505,
+       "chunk_ids": [
+        "54187825-d3a7-4875-898f-7a992136c07a",
+        "5f865490-c7c8-44e1-b847-470fe71e0b9d",
+        "aed67d58-fd5d-4182-9bc4-a3bbc2770057",
+        "08b9dcec-1636-4fec-a53a-a62446656ae2",
+        "52146cbb-2b41-4be5-8392-2ee9d9bedb7b"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.5015,
+       "doc_pages": [
+        [
+         "Tree of Thoughts: Delibe",
+         9
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         1
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         2
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         3
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         12
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "aed67d58-fd5d-4182-9bc4-a3bbc2770057",
+        "54187825-d3a7-4875-898f-7a992136c07a",
+        "52146cbb-2b41-4be5-8392-2ee9d9bedb7b",
+        "08b9dcec-1636-4fec-a53a-a62446656ae2",
+        "5f865490-c7c8-44e1-b847-470fe71e0b9d"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scope": "cross",
+   "summary": {
+    "auto": {
+     "answerable": 27,
+     "recall@5": 0.7778,
+     "mrr": 0.6852,
+     "avg_seconds": 4.619
+    },
+    "dense": {
+     "answerable": 27,
+     "recall@5": 0.7778,
+     "mrr": 0.5864,
+     "avg_seconds": 0.04
+    }
+   },
+   "abstain": null,
+   "questions": [
+    {
+     "id": "q01",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "为什么点积注意力里要把点积除以根号 dk？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.465,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "A Survey on Efficient In",
+         10
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ]
+       ],
+       "elapsed": 4.709,
+       "chunk_ids": [
+        "299b398e-f08a-47d0-b93a-cc0a2a656209",
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "0d23c958-1882-45e7-acf1-d0257f6da200",
+        "a949217c-1566-448d-8cb0-1b848b55772e"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6008,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         4
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "A Survey on Efficient In",
+         10
+        ]
+       ],
+       "elapsed": 0.052,
+       "chunk_ids": [
+        "09de030e-a4f5-4948-816b-eb5fe6980ea2",
+        "299b398e-f08a-47d0-b93a-cc0a2a656209",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "a949217c-1566-448d-8cb0-1b848b55772e",
+        "0d23c958-1882-45e7-acf1-d0257f6da200"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q02",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "Transformer base 模型用了多少个注意力头？",
+     "gold_pages": [
+      5
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9278,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Exploring the Limits of ",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         2
+        ]
+       ],
+       "elapsed": 4.687,
+       "chunk_ids": [
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "469203c2-1ee4-4ad1-8014-a18f4e52eb5e",
+        "7e407808-c904-4838-b7f9-227137bb7c54"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6333,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         2
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Exploring the Limits of ",
+         5
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "7e407808-c904-4838-b7f9-227137bb7c54",
+        "0b6ab750-6776-4b32-9e59-ff048ba07e61",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "469203c2-1ee4-4ad1-8014-a18f4e52eb5e",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q03",
+     "type": "precise",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "Transformer (big) 在 WMT 2014 英德翻译上 BLEU 是多少？",
+     "gold_pages": [
+      1,
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9984,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ]
+       ],
+       "elapsed": 4.709,
+       "chunk_ids": [
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "a68d1780-cb29-4e58-916c-f0dec1e25a88"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6858,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         1
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "717ee5bb-c7d7-49ed-952a-6390bf89a0ea",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "a68d1780-cb29-4e58-916c-f0dec1e25a88"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q04",
+     "type": "precise",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "编码器和解码器各堆叠了多少层？",
+     "gold_pages": [
+      3
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9588,
+       "doc_pages": [
+        [
+         "Exploring the Limits of ",
+         11
+        ],
+        [
+         "Attention Is All You Nee",
+         3
+        ],
+        [
+         "Exploring the Limits of ",
+         20
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ],
+        [
+         "A Survey of Large Langua",
+         22
+        ]
+       ],
+       "elapsed": 4.706,
+       "chunk_ids": [
+        "eb9703d8-d2ea-4228-93eb-08a6723f97fb",
+        "2761da49-337a-4390-b8e5-49e19871f9a5",
+        "0243d844-f9f7-483f-9d04-14b002812c00",
+        "8889e526-655f-4900-b651-601ca4b6df0c",
+        "8b765381-fb3f-443c-a38a-799c4dde3a10"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6088,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         3
+        ],
+        [
+         "Exploring the Limits of ",
+         20
+        ],
+        [
+         "Exploring the Limits of ",
+         11
+        ],
+        [
+         "A Survey of Large Langua",
+         22
+        ],
+        [
+         "Attention Is All You Nee",
+         5
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "2761da49-337a-4390-b8e5-49e19871f9a5",
+        "0243d844-f9f7-483f-9d04-14b002812c00",
+        "eb9703d8-d2ea-4228-93eb-08a6723f97fb",
+        "8b765381-fb3f-443c-a38a-799c4dde3a10",
+        "8889e526-655f-4900-b651-601ca4b6df0c"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q05",
+     "type": "single",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "训练用了什么优化器和学习率调度策略？",
+     "gold_pages": [
+      7
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.8911,
+       "doc_pages": [
+        [
+         "LLaMA: Open and Efficien",
+         3
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         20
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         21
+        ],
+        [
+         "A Survey of Large Langua",
+         35
+        ],
+        [
+         "Exploring the Limits of ",
+         42
+        ]
+       ],
+       "elapsed": 4.684,
+       "chunk_ids": [
+        "c52c13d1-7ae2-460c-928f-6270a3f12009",
+        "484994e2-4e6c-4a95-9c45-0564dca360e0",
+        "b892260e-ff45-4c49-ae60-050782f4dd51",
+        "62ec3855-32cf-413f-8348-4a3f65160dd0",
+        "157b9ee6-96b9-456b-af23-4f373aae0e05"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.6452,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         20
+        ],
+        [
+         "Exploring the Limits of ",
+         42
+        ],
+        [
+         "LLaMA: Open and Efficien",
+         3
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         21
+        ],
+        [
+         "A Survey of Large Langua",
+         35
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "484994e2-4e6c-4a95-9c45-0564dca360e0",
+        "157b9ee6-96b9-456b-af23-4f373aae0e05",
+        "c52c13d1-7ae2-460c-928f-6270a3f12009",
+        "b892260e-ff45-4c49-ae60-050782f4dd51",
+        "62ec3855-32cf-413f-8348-4a3f65160dd0"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q06",
+     "type": "multi",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "为什么要加位置编码，又为什么选正弦余弦函数？",
+     "gold_pages": [
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.001,
+       "doc_pages": [
+        [
+         "Toolformer: Language Mod",
+         3
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         9
+        ],
+        [
+         "Training language models",
+         15
+        ],
+        [
+         "Toolformer: Language Mod",
+         15
+        ],
+        [
+         "A Survey of Large Langua",
+         61
+        ]
+       ],
+       "elapsed": 4.572,
+       "chunk_ids": [
+        "1f7f158e-e16e-419b-9ed8-04b32876d742",
+        "5ee98240-6844-4164-a20a-af1f7bb90387",
+        "c30e8005-93c0-463f-98d8-dc24ead8ffe4",
+        "e967354e-df35-472b-a6a2-dee8726621e1",
+        "c2d044d4-46c5-434a-82ea-f34ae9a4e634"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.5337,
+       "doc_pages": [
+        [
+         "Training language models",
+         15
+        ],
+        [
+         "Toolformer: Language Mod",
+         3
+        ],
+        [
+         "Toolformer: Language Mod",
+         15
+        ],
+        [
+         "A Survey of Large Langua",
+         24
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         9
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "c30e8005-93c0-463f-98d8-dc24ead8ffe4",
+        "1f7f158e-e16e-419b-9ed8-04b32876d742",
+        "e967354e-df35-472b-a6a2-dee8726621e1",
+        "8662ef6f-3478-440c-b34f-f567eeea1ca2",
+        "5ee98240-6844-4164-a20a-af1f7bb90387"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q07",
+     "type": "unanswerable",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "这个模型在中英翻译任务上的 BLEU 分数是多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.967,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ],
+        [
+         "Attention Is All You Nee",
+         9
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ]
+       ],
+       "elapsed": 4.708,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "a68d1780-cb29-4e58-916c-f0dec1e25a88",
+        "87c6e074-96e9-4164-bddc-3ffd95ea0d8c",
+        "22f2c16b-c835-43af-a926-1a94f07ea64a"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.6761,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ],
+        [
+         "Exploring the Limits of ",
+         38
+        ],
+        [
+         "Exploring the Limits of ",
+         14
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "a68d1780-cb29-4e58-916c-f0dec1e25a88",
+        "72bd6019-8d8b-4859-92ed-afb57b46d799",
+        "22f2c16b-c835-43af-a926-1a94f07ea64a"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q08",
+     "type": "unanswerable",
+     "doc": "Attention Is All You Need",
+     "doc_id": "d275b633-1c98-4559-8088-ea93c60a411a",
+     "question": "训练整个模型一共花了多少美元？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0227,
+       "doc_pages": [
+        [
+         "LLaMA: Open and Efficien",
+         10
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         27
+        ]
+       ],
+       "elapsed": 4.568,
+       "chunk_ids": [
+        "bad88bf8-2c7e-4dbb-b568-689653a30378",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "453649e1-b7b6-4586-b57b-33451ca396b4",
+        "61047133-39c5-48a7-aa45-11aaa56cecc4"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5895,
+       "doc_pages": [
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "Exploring the Limits of ",
+         42
+        ],
+        [
+         "LLaMA: Open and Efficien",
+         10
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ]
+       ],
+       "elapsed": 0.031,
+       "chunk_ids": [
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "453649e1-b7b6-4586-b57b-33451ca396b4",
+        "b2e1dafd-a0a2-47fa-b52c-e8483f47b643",
+        "bad88bf8-2c7e-4dbb-b568-689653a30378",
+        "6e96c805-96a2-4702-9af7-19fb4b6d8449"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q09",
+     "type": "multi",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 的两个预训练目标分别是什么？",
+     "gold_pages": [
+      2
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.9817,
+       "doc_pages": [
+        [
+         "Exploring the Limits of ",
+         22
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "cc7f4dca-856c-4eab-984a-7a5d681498c4",
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "c1673e88-87af-40ea-b165-dc89bd8066d1",
+        "f457f055-f332-484a-8c90-1126fa74268a"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.6229,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ],
+        [
+         "Exploring the Limits of ",
+         21
+        ],
+        [
+         "Exploring the Limits of ",
+         22
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ]
+       ],
+       "elapsed": 0.03,
+       "chunk_ids": [
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d",
+        "fb9605ce-5f14-4b5f-9969-5646cc33cd78",
+        "cc7f4dca-856c-4eab-984a-7a5d681498c4",
+        "f457f055-f332-484a-8c90-1126fa74268a"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q10",
+     "type": "precise",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "MLM 预训练时被 mask 的 token 比例是多少？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9907,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         12
+        ],
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ]
+       ],
+       "elapsed": 4.563,
+       "chunk_ids": [
+        "799e6106-c96d-4635-8ed4-adf59b4ebc75",
+        "fe8feddc-9ea0-4ab7-8d9f-2fcb46795708",
+        "257aeb31-d682-43d4-a817-45a44858ea77",
+        "86f9758b-e83c-4594-acdf-26885183e85d",
+        "de9c9d25-2aa2-4ff5-a6f1-aaed848cc1a6"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.5869,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         13
+        ],
+        [
+         "BERT: Pre-training of De",
+         16
+        ],
+        [
+         "BERT: Pre-training of De",
+         4
+        ]
+       ],
+       "elapsed": 0.052,
+       "chunk_ids": [
+        "799e6106-c96d-4635-8ed4-adf59b4ebc75",
+        "fe8feddc-9ea0-4ab7-8d9f-2fcb46795708",
+        "de9c9d25-2aa2-4ff5-a6f1-aaed848cc1a6",
+        "86f9758b-e83c-4594-acdf-26885183e85d",
+        "6f81e2b0-a092-428b-b3c3-2bcdf14e5c0f"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q11",
+     "type": "single",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 的输入表示由哪几部分 embedding 相加而成？",
+     "gold_pages": [
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9674,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         1
+        ]
+       ],
+       "elapsed": 4.704,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "63ae14e1-3cca-49a0-9240-f8dd764fb681",
+        "ddd9c241-31c8-47ef-ae09-dda20b3a5ee0",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "3e515469-321d-489c-87e5-7f2b61cb9a7d"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.7057,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "63ae14e1-3cca-49a0-9240-f8dd764fb681",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "ddd9c241-31c8-47ef-ae09-dda20b3a5ee0"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q12",
+     "type": "unanswerable",
+     "doc": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "doc_id": "820b5a6a-b203-4451-a9d2-f64067817fe6",
+     "question": "BERT 在代码生成任务上的 pass@1 是多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.066,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         4
+        ],
+        [
+         "BERT: Pre-training of De",
+         14
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 4.689,
+       "chunk_ids": [
+        "b5d42c24-8a7f-458b-aace-9878a2e84e6e",
+        "e46fa4c5-af9d-42a7-bbd1-0c16f35fb00b",
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "7d2dbb31-0347-4b63-9076-122f19f88c29"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5951,
+       "doc_pages": [
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         14
+        ],
+        [
+         "BERT: Pre-training of De",
+         5
+        ],
+        [
+         "BERT: Pre-training of De",
+         3
+        ],
+        [
+         "BERT: Pre-training of De",
+         9
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "071b5119-fa4c-4477-ac51-b052ed0194d4",
+        "e46fa4c5-af9d-42a7-bbd1-0c16f35fb00b",
+        "01f9271e-f5cd-4402-b0bf-31bd9b7088c6",
+        "c1673e88-87af-40ea-b165-dc89bd8066d1",
+        "7d2dbb31-0347-4b63-9076-122f19f88c29"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q13",
+     "type": "multi",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 有多少参数，训练用了多少 token？",
+     "gold_pages": [
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9955,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         8
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         8
+        ],
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         19
+        ],
+        [
+         "Language Models are Few-",
+         21
+        ]
+       ],
+       "elapsed": 4.544,
+       "chunk_ids": [
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7",
+        "43ec47f5-a1c1-4b08-a839-980cea8f25bb",
+        "b7212cb4-6f03-47da-941a-bbf6fc9aa60f",
+        "d6bc6d19-a75a-4301-9655-40f2a87a664c",
+        "75078841-9a60-4fca-9e40-9357db6d72c2"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6423,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         46
+        ],
+        [
+         "Language Models are Few-",
+         8
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         8
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         19
+        ],
+        [
+         "Language Models are Few-",
+         19
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "b7212cb4-6f03-47da-941a-bbf6fc9aa60f",
+        "1d467a14-9626-4f51-a2e7-abec2f8400a7",
+        "43ec47f5-a1c1-4b08-a839-980cea8f25bb",
+        "d6bc6d19-a75a-4301-9655-40f2a87a664c",
+        "443679ca-4506-4850-a4a4-d05ba8c85c4b"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q14",
+     "type": "single",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 在 TriviaQA 上的少样本表现如何？",
+     "gold_pages": [
+      5,
+      10,
+      13,
+      14,
+      45,
+      59,
+      63,
+      70
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.995,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         14
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         18
+        ]
+       ],
+       "elapsed": 4.71,
+       "chunk_ids": [
+        "864b5388-7025-4aa6-b40c-e98568aea9eb",
+        "5984831b-b1b5-43a3-a392-36210f891ced",
+        "083830bb-63ff-46eb-be01-7869ec21205b",
+        "6e257c0b-4383-4386-a241-7b344e280c58",
+        "4845b3e0-543b-411b-b58d-d496a882b877"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.7224,
+       "doc_pages": [
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         14
+        ],
+        [
+         "Language Models are Few-",
+         13
+        ],
+        [
+         "Language Models are Few-",
+         18
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "864b5388-7025-4aa6-b40c-e98568aea9eb",
+        "5984831b-b1b5-43a3-a392-36210f891ced",
+        "083830bb-63ff-46eb-be01-7869ec21205b",
+        "6e257c0b-4383-4386-a241-7b344e280c58",
+        "b1cf4fa9-1dfa-4a18-915f-63d7ad6cffc5"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q15",
+     "type": "unanswerable",
+     "doc": "Language Models are Few-Shot Learners",
+     "doc_id": "07f78316-2162-4751-a0f3-590b41cb8eb6",
+     "question": "GPT-3 训练时用了多少张 A100 显卡？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.184,
+       "doc_pages": [
+        [
+         "A Survey of Large Langua",
+         33
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "Language Models are Few-",
+         23
+        ],
+        [
+         "LLaMA: Open and Efficien",
+         11
+        ],
+        [
+         "Language Models are Few-",
+         22
+        ]
+       ],
+       "elapsed": 4.71,
+       "chunk_ids": [
+        "98551b65-1b1f-4a16-a7aa-c688e74e279c",
+        "bf4b60c4-b75c-446a-b9e6-138a02d484db",
+        "521bb6c5-e689-4dbd-aa3c-41e09f9b19a7",
+        "e8f4d4ec-1df9-47dc-9ddd-0c599aa9a3f2",
+        "a8f10471-fbea-41de-b03c-bb75a4577154"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.6021,
+       "doc_pages": [
+        [
+         "LLaMA: Open and Efficien",
+         11
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "Language Models are Few-",
+         23
+        ],
+        [
+         "Attention Is All You Nee",
+         8
+        ],
+        [
+         "A Survey of Large Langua",
+         33
+        ]
+       ],
+       "elapsed": 0.062,
+       "chunk_ids": [
+        "e8f4d4ec-1df9-47dc-9ddd-0c599aa9a3f2",
+        "bf4b60c4-b75c-446a-b9e6-138a02d484db",
+        "521bb6c5-e689-4dbd-aa3c-41e09f9b19a7",
+        "25105570-fbbc-4b67-accd-1a2bfe3b2200",
+        "98551b65-1b1f-4a16-a7aa-c688e74e279c"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q16",
+     "type": "multi",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "LoRA 的核心思想是什么，它怎么减少可训练参数？",
+     "gold_pages": [
+      1,
+      2,
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9694,
+       "doc_pages": [
+        [
+         "A Survey of Large Langua",
+         43
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         3
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ]
+       ],
+       "elapsed": 4.916,
+       "chunk_ids": [
+        "e5791cfc-de6d-4a6b-9c31-78e56e41124d",
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "4f3cfff6-f7d0-4887-9b4d-59bf14c0a9c4",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.6538,
+       "doc_pages": [
+        [
+         "A Survey of Large Langua",
+         43
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         3
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ]
+       ],
+       "elapsed": 0.042,
+       "chunk_ids": [
+        "e5791cfc-de6d-4a6b-9c31-78e56e41124d",
+        "4f3cfff6-f7d0-4887-9b4d-59bf14c0a9c4",
+        "18e7fefc-14bb-4d41-bc87-be6021c16391",
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q17",
+     "type": "single",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "实验中 LoRA 的秩 r 取多少，对效果有什么影响？",
+     "gold_pages": [
+      10,
+      11,
+      23,
+      26
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.8725,
+       "doc_pages": [
+        [
+         "LoRA: Low-Rank Adaptatio",
+         10
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         12
+        ]
+       ],
+       "elapsed": 4.703,
+       "chunk_ids": [
+        "be722784-4bec-4aa3-946b-04b8e0edcd12",
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "e9caf183-72c5-41b3-a560-2ec9f84625bb"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6313,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         10
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         4
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         19
+        ]
+       ],
+       "elapsed": 0.057,
+       "chunk_ids": [
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5",
+        "be722784-4bec-4aa3-946b-04b8e0edcd12",
+        "16f50ca2-905a-4175-a944-8c9299f4b41f",
+        "b651f3c9-6e70-4c85-926b-45c2b0071a97",
+        "08ce5018-823d-45b1-bb08-bbcad57b590a"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q18",
+     "type": "precise",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "相比全量微调，LoRA 把显存需求降低了多少？",
+     "gold_pages": [
+      1
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.608,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         4
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ]
+       ],
+       "elapsed": 4.71,
+       "chunk_ids": [
+        "cbdc5eb6-1081-495e-9a8c-d84d1aa186be",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "c4544326-1c3b-4eb4-b873-d908ec785c45",
+        "9d193e3e-82d5-4c65-a64f-e006ff8ec981",
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.6187,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         6
+        ]
+       ],
+       "elapsed": 0.051,
+       "chunk_ids": [
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "9d193e3e-82d5-4c65-a64f-e006ff8ec981",
+        "c4544326-1c3b-4eb4-b873-d908ec785c45",
+        "f8aaf9a2-4dc3-4d85-819a-2f3bdfb582c4"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q19",
+     "type": "unanswerable",
+     "doc": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "doc_id": "00370a8e-56ed-4e90-90b0-57831336dca8",
+     "question": "LoRA 在图像分割任务上的 mIoU 提升多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.0034,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         4
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "A Survey on Efficient In",
+         15
+        ]
+       ],
+       "elapsed": 4.706,
+       "chunk_ids": [
+        "cbdc5eb6-1081-495e-9a8c-d84d1aa186be",
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "7cf176d7-0fb4-4b98-aa1b-b3f43a016223"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5825,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         22
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         4
+        ],
+        [
+         "A Survey on Efficient In",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "1d1e97c2-0877-47d1-8237-59d5610d7dc5",
+        "cbdc5eb6-1081-495e-9a8c-d84d1aa186be",
+        "7cf176d7-0fb4-4b98-aa1b-b3f43a016223",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q20",
+     "type": "multi",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG 由哪两个组件构成，它们怎么配合？",
+     "gold_pages": [
+      2,
+      3,
+      19
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.5919,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ]
+       ],
+       "elapsed": 4.146,
+       "chunk_ids": [
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb",
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "76a1fd33-c292-463b-8462-780d10285434",
+        "795b79bf-2f09-4434-a41f-beed078066ab",
+        "087e2448-dec7-46e0-997c-db61cf0b2670"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.5928,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ]
+       ],
+       "elapsed": 0.026,
+       "chunk_ids": [
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb",
+        "795b79bf-2f09-4434-a41f-beed078066ab",
+        "151f0ff0-0366-48c6-88d3-a91bb31c40d5",
+        "76a1fd33-c292-463b-8462-780d10285434"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q21",
+     "type": "precise",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG-Sequence 和 RAG-Token 的区别是什么？",
+     "gold_pages": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      17
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9747,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         12
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ]
+       ],
+       "elapsed": 4.787,
+       "chunk_ids": [
+        "229a8e26-c060-40ae-a07f-a709327d1f6c",
+        "befef59e-2743-4199-9dcd-7342305905fc",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "44902166-6c41-4fee-8287-4681fea4ec4b",
+        "151f0ff0-0366-48c6-88d3-a91bb31c40d5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.616,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         3
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         12
+        ]
+       ],
+       "elapsed": 0.063,
+       "chunk_ids": [
+        "229a8e26-c060-40ae-a07f-a709327d1f6c",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "befef59e-2743-4199-9dcd-7342305905fc",
+        "151f0ff0-0366-48c6-88d3-a91bb31c40d5",
+        "44902166-6c41-4fee-8287-4681fea4ec4b"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q22",
+     "type": "single",
+     "doc": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "doc_id": "6822d174-bead-4939-a272-b567ef977cd0",
+     "question": "RAG 在 Natural Questions 上取得什么结果？",
+     "gold_pages": [
+      2,
+      3,
+      4,
+      5,
+      12,
+      18,
+      19
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.4188,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ]
+       ],
+       "elapsed": 4.166,
+       "chunk_ids": [
+        "8be593d0-d474-4722-8e16-1b618fdcde16",
+        "6f7f5fa7-79d0-4cbc-a8ac-342d8aae02ca",
+        "d27274c4-8281-4049-98d3-18a6e115c93e",
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.5895,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         5
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         6
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "6f7f5fa7-79d0-4cbc-a8ac-342d8aae02ca",
+        "8be593d0-d474-4722-8e16-1b618fdcde16",
+        "d27274c4-8281-4049-98d3-18a6e115c93e",
+        "1ef714b6-b62d-4cb1-9f1a-603a19e950b3",
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q23",
+     "type": "multi",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "思维链提示是什么，在哪个基准上提升了效果？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      18,
+      19,
+      20,
+      25,
+      27
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9501,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         16
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         1
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         20
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         4
+        ]
+       ],
+       "elapsed": 4.706,
+       "chunk_ids": [
+        "b5e253d0-c339-4877-89e8-8c56c7d3ce9e",
+        "b917f2ae-3cb5-40d9-9cf8-3d129c5000c3",
+        "f74b5681-978f-493d-b401-e84af98500f0",
+        "fc8cf072-a510-48fc-9442-7bd3b4ba2a2b",
+        "c79f5d52-b2cd-4811-b55a-276c8dd07514"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.547,
+       "doc_pages": [
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         16
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         1
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         20
+        ],
+        [
+         "Chain-of-Thought Prompti",
+         7
+        ]
+       ],
+       "elapsed": 0.05,
+       "chunk_ids": [
+        "f74b5681-978f-493d-b401-e84af98500f0",
+        "b5e253d0-c339-4877-89e8-8c56c7d3ce9e",
+        "b917f2ae-3cb5-40d9-9cf8-3d129c5000c3",
+        "fc8cf072-a510-48fc-9442-7bd3b4ba2a2b",
+        "45da7b42-f457-48d5-87d0-320f15e5493e"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q24",
+     "type": "precise",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "CoT 在哪个模型规模上才开始显现效果？",
+     "gold_pages": [
+      4,
+      8
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.6885,
+       "doc_pages": [
+        [
+         "A Survey of Large Langua",
+         53
+        ],
+        [
+         "A Survey of Large Langua",
+         6
+        ],
+        [
+         "A Survey of Large Langua",
+         96
+        ],
+        [
+         "A Survey of Large Langua",
+         96
+        ],
+        [
+         "A Survey of Large Langua",
+         92
+        ]
+       ],
+       "elapsed": 4.683,
+       "chunk_ids": [
+        "ae48fe6d-b238-4f81-ac60-8aea4bf0419e",
+        "796058b1-ec10-4d10-b59a-d88343c9aac7",
+        "e550835a-2af0-4492-947b-5ec7c0f80a32",
+        "912d7240-c527-4d10-88b4-e171f7d2fabd",
+        "1052130b-c6c2-4f2d-a7ac-d5bb282c425d"
+       ]
+      },
+      "dense": {
+       "hit": false,
+       "rank": null,
+       "top_score": 0.5874,
+       "doc_pages": [
+        [
+         "A Survey of Large Langua",
+         53
+        ],
+        [
+         "A Survey of Large Langua",
+         96
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         10
+        ],
+        [
+         "A Survey of Large Langua",
+         96
+        ],
+        [
+         "A Survey of Large Langua",
+         92
+        ]
+       ],
+       "elapsed": 0.031,
+       "chunk_ids": [
+        "ae48fe6d-b238-4f81-ac60-8aea4bf0419e",
+        "e550835a-2af0-4492-947b-5ec7c0f80a32",
+        "74fd61a9-8836-4513-8e8f-e542477ff2e7",
+        "912d7240-c527-4d10-88b4-e171f7d2fabd",
+        "1052130b-c6c2-4f2d-a7ac-d5bb282c425d"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q25",
+     "type": "unanswerable",
+     "doc": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "doc_id": "ceb498f2-e0ce-4993-8668-aec8c35c78b0",
+     "question": "CoT 在语音识别任务上的词错误率降低多少？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.7328,
+       "doc_pages": [
+        [
+         "Tree of Thoughts: Delibe",
+         6
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         8
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         8
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         6
+        ]
+       ],
+       "elapsed": 4.689,
+       "chunk_ids": [
+        "1b712771-384f-49df-8ef1-9fce2abc7d8b",
+        "021c9b42-aa36-4ea6-82f9-6902415e9ccc",
+        "9f0fcbf8-77ce-4ebe-aa4b-baf8861e9010",
+        "5ad40a6b-62fe-4b02-b29e-48b494ca1574",
+        "c27e608f-55dd-42a8-8e0f-3aa35b0c07ae"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.6126,
+       "doc_pages": [
+        [
+         "Tree of Thoughts: Delibe",
+         8
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         6
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         6
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         6
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         7
+        ]
+       ],
+       "elapsed": 0.027,
+       "chunk_ids": [
+        "021c9b42-aa36-4ea6-82f9-6902415e9ccc",
+        "1b712771-384f-49df-8ef1-9fce2abc7d8b",
+        "e85caf5e-226c-4d3b-8e76-b51139f1519d",
+        "c27e608f-55dd-42a8-8e0f-3aa35b0c07ae",
+        "5ad40a6b-62fe-4b02-b29e-48b494ca1574"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q26",
+     "type": "multi",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 怎么把推理和行动结合起来？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      26,
+      27,
+      32,
+      33
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9615,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         2
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ]
+       ],
+       "elapsed": 4.683,
+       "chunk_ids": [
+        "e7a745aa-7263-465d-af44-169ed2524e32",
+        "e46d8286-1af5-463b-807b-4ad53984eef4",
+        "aeb2e694-b5f4-4d5c-a77a-9afa771e7baa",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6839,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         1
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         2
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "e7a745aa-7263-465d-af44-169ed2524e32",
+        "e46d8286-1af5-463b-807b-4ad53984eef4",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "aeb2e694-b5f4-4d5c-a77a-9afa771e7baa",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q27",
+     "type": "precise",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 在哪些任务上做了评测？",
+     "gold_pages": [
+      1,
+      2,
+      3,
+      7,
+      12,
+      14,
+      15
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9939,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         10
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ]
+       ],
+       "elapsed": 4.5,
+       "chunk_ids": [
+        "174e310f-7531-4bc3-b3cb-6c94c90e3dc6",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "6f6822f4-fbc3-455e-849d-dc1a9630a849",
+        "640fb8a4-0659-471c-8982-29185c947559"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6282,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         10
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         4
+        ]
+       ],
+       "elapsed": 0.031,
+       "chunk_ids": [
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "6f6822f4-fbc3-455e-849d-dc1a9630a849",
+        "174e310f-7531-4bc3-b3cb-6c94c90e3dc6",
+        "640fb8a4-0659-471c-8982-29185c947559",
+        "66479e9e-55f6-41b1-8535-a6fe0ef7e12d"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q28",
+     "type": "unanswerable",
+     "doc": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "doc_id": "e5182623-183c-4069-8b0b-65d619eb9d26",
+     "question": "ReAct 训练时用了多少张 TPU？",
+     "gold_pages": [],
+     "expect_abstain": true,
+     "modes": {
+      "auto": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.008,
+       "doc_pages": [
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "Exploring the Limits of ",
+         12
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         17
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "594f7823-3ad1-47f4-92f6-6772fe131d45",
+        "86a050ab-d771-4a93-83df-8be2da58c731",
+        "bf4b60c4-b75c-446a-b9e6-138a02d484db"
+       ]
+      },
+      "dense": {
+       "hit": null,
+       "rank": null,
+       "top_score": 0.5783,
+       "doc_pages": [
+        [
+         "Exploring the Limits of ",
+         12
+        ],
+        [
+         "Attention Is All You Nee",
+         7
+        ],
+        [
+         "ReAct: Synergizing Reaso",
+         3
+        ],
+        [
+         "Exploring the Limits of ",
+         27
+        ],
+        [
+         "LoRA: Low-Rank Adaptatio",
+         5
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "594f7823-3ad1-47f4-92f6-6772fe131d45",
+        "2ed56513-1931-4823-8f42-b0b0ba2f4659",
+        "583a4a78-2f82-4980-a01b-bf806c38b2e5",
+        "f6754b68-f238-40ec-a76c-04e8e08df58c",
+        "bf4b60c4-b75c-446a-b9e6-138a02d484db"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q29",
+     "type": "multi",
+     "doc": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "doc_id": "02bdf301-770e-4815-a82b-451f8dd34ab0",
+     "question": "QLoRA 的三个关键创新是什么？",
+     "gold_pages": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9316,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         6
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ]
+       ],
+       "elapsed": 4.503,
+       "chunk_ids": [
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "350bbf78-b3d4-48f1-b7b9-6f1730514df3",
+        "a2687fcb-74d4-4bbc-8b21-19c2cef99b5e",
+        "be210107-4608-46cb-8819-b4457594fc6d"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.5557,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         1
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         16
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         5
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         6
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "b605ac3c-7ca4-4e9b-be6a-d24c28944b32",
+        "d6747197-16d7-4391-a9ce-3c61d1d359a3",
+        "a2687fcb-74d4-4bbc-8b21-19c2cef99b5e",
+        "3ceb0657-282d-4001-b0d1-3bafa9b874e3",
+        "350bbf78-b3d4-48f1-b7b9-6f1730514df3"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q30",
+     "type": "single",
+     "doc": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "doc_id": "02bdf301-770e-4815-a82b-451f8dd34ab0",
+     "question": "Guanaco 模型的表现如何？",
+     "gold_pages": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      25,
+      26
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9363,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         9
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         13
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         2
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ]
+       ],
+       "elapsed": 4.685,
+       "chunk_ids": [
+        "669d2ad7-180d-46cd-b26d-67fce69716f5",
+        "ad1c1519-d6af-4d26-984d-b5b0d426694c",
+        "850c9728-f3a6-41eb-8cc7-aa0795d97d53",
+        "9d193e3e-82d5-4c65-a64f-e006ff8ec981",
+        "6d284cac-2769-4ec0-b5cc-fa1100b0f031"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6422,
+       "doc_pages": [
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         9
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         15
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         13
+        ],
+        [
+         "QLoRA: Efficient Finetun",
+         11
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "6d284cac-2769-4ec0-b5cc-fa1100b0f031",
+        "669d2ad7-180d-46cd-b26d-67fce69716f5",
+        "850c9728-f3a6-41eb-8cc7-aa0795d97d53",
+        "ad1c1519-d6af-4d26-984d-b5b0d426694c",
+        "94b54da0-8a4d-4d9a-b1c6-227f26b9cc92"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "doc": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+     "doc_id": "96b39bb1-c512-486b-a52b-9741639ec235",
+     "question": "这篇综述把 RAG 的发展分成哪几个范式？",
+     "gold_pages": [
+      1,
+      2,
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9154,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ]
+       ],
+       "elapsed": 4.158,
+       "chunk_ids": [
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "087e2448-dec7-46e0-997c-db61cf0b2670",
+        "c16ccf81-7898-435d-91c2-51fc9e43ea41",
+        "795b79bf-2f09-4434-a41f-beed078066ab",
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.6593,
+       "doc_pages": [
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         1
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         2
+        ],
+        [
+         "Retrieval-Augmented Gene",
+         4
+        ]
+       ],
+       "elapsed": 0.058,
+       "chunk_ids": [
+        "087e2448-dec7-46e0-997c-db61cf0b2670",
+        "ac306deb-628e-4e8c-891f-b3c07c0b4d6e",
+        "c16ccf81-7898-435d-91c2-51fc9e43ea41",
+        "4ac46282-4d8b-4109-a300-6d44d40d01cb",
+        "795b79bf-2f09-4434-a41f-beed078066ab"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q32",
+     "type": "single",
+     "doc": "Mixtral of Experts",
+     "doc_id": "1b2775b4-46e4-4d6a-890f-2b9cfd0f945b",
+     "question": "Mixtral 每个 token 激活多少参数？",
+     "gold_pages": [
+      1,
+      4
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.9879,
+       "doc_pages": [
+        [
+         "Mixtral of Experts",
+         8
+        ],
+        [
+         "Mixtral of Experts",
+         4
+        ],
+        [
+         "Mixtral of Experts",
+         1
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ]
+       ],
+       "elapsed": 4.503,
+       "chunk_ids": [
+        "ae126766-901a-4e34-a050-db6ebbf75780",
+        "3d7bc5c3-35ab-4d4d-8c88-71ce898887e0",
+        "87744c8d-93a5-441c-8f27-843fad41acee",
+        "035d39c2-d334-40b9-995a-0f360cc6807f",
+        "8c243576-ed07-407c-84fe-69b39b0059a5"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 2,
+       "top_score": 0.6078,
+       "doc_pages": [
+        [
+         "Mixtral of Experts",
+         8
+        ],
+        [
+         "Mixtral of Experts",
+         1
+        ],
+        [
+         "Mixtral of Experts",
+         2
+        ],
+        [
+         "Mixtral of Experts",
+         3
+        ],
+        [
+         "Mixtral of Experts",
+         4
+        ]
+       ],
+       "elapsed": 0.028,
+       "chunk_ids": [
+        "ae126766-901a-4e34-a050-db6ebbf75780",
+        "87744c8d-93a5-441c-8f27-843fad41acee",
+        "8c243576-ed07-407c-84fe-69b39b0059a5",
+        "e0d25622-7d04-4573-a173-d130b5d90135",
+        "3d7bc5c3-35ab-4d4d-8c88-71ce898887e0"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q33",
+     "type": "single",
+     "doc": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+     "doc_id": "3d402951-69a1-42ef-b600-3af8e626f606",
+     "question": "Toolformer 让模型学会使用哪几类工具？",
+     "gold_pages": [
+      1,
+      4,
+      5,
+      6,
+      8,
+      15
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.9978,
+       "doc_pages": [
+        [
+         "Toolformer: Language Mod",
+         1
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ],
+        [
+         "Toolformer: Language Mod",
+         10
+        ],
+        [
+         "Toolformer: Language Mod",
+         8
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ]
+       ],
+       "elapsed": 4.683,
+       "chunk_ids": [
+        "c64f3d12-d4f0-41a5-9f65-4c7081b5601f",
+        "c06c7a8c-baa5-4328-8314-d364c338479f",
+        "cc801071-6dd3-4600-938e-b22a83d7727a",
+        "3694e0ad-1b8b-4d82-b668-3c2bc407aba7",
+        "df1559dc-2cd1-4cb6-841b-be831da8d2be"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.673,
+       "doc_pages": [
+        [
+         "Toolformer: Language Mod",
+         10
+        ],
+        [
+         "Toolformer: Language Mod",
+         2
+        ],
+        [
+         "Toolformer: Language Mod",
+         1
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ],
+        [
+         "Toolformer: Language Mod",
+         11
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "cc801071-6dd3-4600-938e-b22a83d7727a",
+        "9ab2ba3d-5942-4d1a-b8fb-81cc6d2ac984",
+        "c64f3d12-d4f0-41a5-9f65-4c7081b5601f",
+        "df1559dc-2cd1-4cb6-841b-be831da8d2be",
+        "c06c7a8c-baa5-4328-8314-d364c338479f"
+       ]
+      }
+     }
+    },
+    {
+     "id": "q34",
+     "type": "multi",
+     "doc": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+     "doc_id": "2db3278e-7eb9-48d8-85f8-a8d05f924121",
+     "question": "思维树方法相比思维链做了什么改进？",
+     "gold_pages": [
+      1,
+      2,
+      3
+     ],
+     "expect_abstain": false,
+     "modes": {
+      "auto": {
+       "hit": true,
+       "rank": 1,
+       "top_score": 0.1571,
+       "doc_pages": [
+        [
+         "Tree of Thoughts: Delibe",
+         1
+        ],
+        [
+         "A Survey of Large Langua",
+         53
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         9
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         2
+        ],
+        [
+         "Deep contextualized word",
+         5
+        ]
+       ],
+       "elapsed": 4.501,
+       "chunk_ids": [
+        "54187825-d3a7-4875-898f-7a992136c07a",
+        "9061616b-e520-4cb0-afa6-0c1f0ef9168c",
+        "aed67d58-fd5d-4182-9bc4-a3bbc2770057",
+        "52146cbb-2b41-4be5-8392-2ee9d9bedb7b",
+        "71d98409-2158-4fcb-bdd5-810980d53b46"
+       ]
+      },
+      "dense": {
+       "hit": true,
+       "rank": 3,
+       "top_score": 0.5063,
+       "doc_pages": [
+        [
+         "Deep contextualized word",
+         4
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         9
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         1
+        ],
+        [
+         "Tree of Thoughts: Delibe",
+         2
+        ],
+        [
+         "Deep contextualized word",
+         5
+        ]
+       ],
+       "elapsed": 0.029,
+       "chunk_ids": [
+        "6d24ca32-8594-4be4-b367-be2393521a99",
+        "aed67d58-fd5d-4182-9bc4-a3bbc2770057",
+        "54187825-d3a7-4875-898f-7a992136c07a",
+        "52146cbb-2b41-4be5-8392-2ee9d9bedb7b",
+        "71d98409-2158-4fcb-bdd5-810980d53b46"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "llm_check": [
+  {
+   "id": "q01",
+   "question": "为什么点积注意力里要把点积除以根号 dk？",
+   "gold": [
+    4
+   ],
+   "answer": "## 为什么要把点积除以 √dk？\n\n**核心原因：防止点积过大，导致 softmax 进入梯度极小的区域。**\n\n具体逻辑链条如下：\n\n1. **问题背景**：当 dk 较小时，加性注意力（additive attention）和点积注意力（dot-product attention）两种机制表现相近；但当 dk 较大时，**不做缩放的**点积注意力表现不如加性注意力 [S1]。\n\n2. **作者的解释（suspect）**：对于较大的 dk，点积的数值会变得很大（\"the dot products grow large in magnitude\"），从而把 softmax 函数推入梯度极其小的区域（\"pushing the softmax function into regions where it has extremely small gradients\"）[S1]。\n\n3. **解决方法**：为了抵消这一效应（\"To counteract this effect\"），作者将点积除以 √dk 进行缩放 [S2]。\n\n4. **理论依据（脚注 4）**：论文用一个简单的概率论证说明点积为什么会变大——假设 q 和 k 的各分量是均值为 0、方差为 1 的独立随机变量，那么它们的点积 q·k = Σᵢ qᵢkᵢ 的均值为 0、**方差为 dk** [S2]。也就是说，dk 越大，点积的数值波动范围越大，这正是需要按 √dk 缩放的原因。\n\n**补充说明**：这一缩放是 Scaled Dot-Product Attention 与普通 dot-product attention 的唯一区别——\"Dot-product attention is identical to our algorithm, except for the scaling factor of √dk\" [S1]。此外，相比使用前馈网络计算兼容函数的加性注意力，点积注意力在实践中更快、更省空间，因为它可以利用高度优化的矩阵乘法代码实现 [S1]。",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    4,
+    4
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 23.86
+  },
+  {
+   "id": "q02",
+   "question": "Transformer base 模型用了多少个注意力头？",
+   "gold": [
+    5
+   ],
+   "answer": "**答案：8 个注意力头（h = 8）。**\n\n依据证据片段：\n\n- 原文明确写道：\"In this work we employ h = 8 parallel attention layers, or heads\" [S1]。\n- 每个头的维度为 d_k = d_v = d_model/h = 64 [S1]，而模型的 d_model = 512 [S3]，与 512/8 = 64 一致。\n- 由于每个头维度降低，其总计算代价“与全维度的单头注意力相近”（\"the total computational cost is similar to that of single-head attention with full dimensionality\"）[S1]。\n\n补充佐证：在 Table 3 的模型变体实验（rows (A)）中，作者改变注意力头数并保持计算量不变，发现单头注意力（single-head）比最佳设置差 0.9 BLEU，而头数过多质量也会下降 [S2]，这说明 8 头是论文中的最佳/base 设置。\n\n（说明：Table 3 中 base 模型一行的具体 h 数值在证据片段中因排版错乱无法直接读取，但正文 [S1] 的表述已明确给出 h = 8，故结论可靠。）",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    5,
+    3,
+    9
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 20.9
+  },
+  {
+   "id": "q03",
+   "question": "Transformer (big) 在 WMT 2014 英德翻译上 BLEU 是多少？",
+   "gold": [
+    1,
+    8
+   ],
+   "answer": "**Transformer (big) 在 WMT 2014 英德（English-to-German）翻译任务上的 BLEU 得分为 28.4** [S1][S2]。\n\n补充细节（均来自证据）：\n\n- 摘要中明确写道：\"Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task\"，并且比已有最佳结果（包括 ensembles）高出超过 2 BLEU [S1]。\n- Table 2 中 Transformer (big) 的 EN-DE BLEU 列数值为 28.4 [S2]。\n- 正文 6.1 节指出，该成绩是\"establishing a new state-of-the-art BLEU score of 28.4\"，超过了此前所有已报道模型（含 ensembles）2.0 BLEU 以上 [S2]。\n- 该模型的训练耗时为在 8 块 P100 GPU 上训练 3.5 天 [S2][S3]。",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    1,
+    8,
+    8
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 14.96
+  },
+  {
+   "id": "q04",
+   "question": "编码器和解码器各堆叠了多少层？",
+   "gold": [
+    3
+   ],
+   "answer": "**编码器和解码器均堆叠 N = 6 层。**\n\n依据证据片段：\n\n- 编码器（Encoder）：由 N = 6 个相同层（identical layers）堆叠而成，每层包含两个子层——multi-head self-attention 机制和一个 position-wise 全连接前馈网络 [S1]。\n- 解码器（Decoder）：同样由 N = 6 个相同层堆叠而成；除编码器层中的两个子层外，还插入了第三个子层，对编码器堆叠的输出执行 multi-head attention [S1]。\n\n也就是说，二者层数相同，均为 6 层 [S1]。",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    3
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 9.85
+  },
+  {
+   "id": "q05",
+   "question": "训练用了什么优化器和学习率调度策略？",
+   "gold": [
+    7
+   ],
+   "answer": "根据证据片段回答：\n\n**优化器**：论文使用 Adam optimizer，具体超参数为 β1 = 0.9、β2 = 0.98、ϵ = 10⁻⁹ [S1]。\n\n**学习率调度策略**：学习率随训练进程动态变化，公式为 [S1]：\n\n> lrate = d_model⁻⁰·⁵ · min(step_num⁻⁰·⁵, step_num · warmup_steps⁻¹·⁵)\n\n该调度策略的含义是（原文表述）：在最初的 warmup_steps 步内学习率线性增加（\"increasing the learning rate linearly for the first warmup_steps training steps\"），此后按步数的平方根倒数比例衰减（\"decreasing it thereafter proportionally to the inverse square root of the step number\"）[S1]。\n\n其中 warmup_steps 取值为 4000 [S2]。",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    7,
+    7
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 14.14
+  },
+  {
+   "id": "q06",
+   "question": "为什么要加位置编码，又为什么选正弦余弦函数？",
+   "gold": [
+    6
+   ],
+   "answer": "## 为什么要加位置编码？\n\n核心原因在于：**Transformer 模型本身不含循环和卷积结构**，即 \"our model contains no recurrence and no convolution\"。如果不额外注入信息，模型无法利用序列的顺序，因此 \"we must inject some information about the relative or absolute position of the tokens in the sequence\"——必须显式注入 token 的相对或绝对位置信息 [S1]。\n\n具体做法是：在 encoder 和 decoder 堆叠的底部，把 \"positional encodings\" 加到 input embeddings 上；位置编码与 embedding 维度相同（都是 d_model），因此两者可以直接相加 [S1]。\n\n## 为什么选正弦余弦函数？\n\n论文使用不同频率的 sine 和 cosine 函数（每个维度对应一个 sinusoid，波长从 2π 到 10000·2π 呈等比数列）[S1]，选择它的理由有两个层面：\n\n1. **便于学习相对位置关系**：作者假设这种函数能让模型 \"easily learn to attend by relative positions\"，因为对任意固定偏移 k，PE_{pos+k} 可以表示为 PE_{pos} 的线性函数 [S1]。\n\n2. **可能具有外推能力**：正弦版本 \"may allow the model to extrapolate to sequence lengths longer than the ones encountered during training\"，即可能外推到比训练时遇到的更长的序列 [S2]。\n\n## 与 learned positional embeddings 的对比\n\n作者也实验过用 learned positional embeddings 替代正弦位置编码，发现 \"the two versions produced nearly identical results\"——两种版本结果几乎相同（见 Table 3 row (E)）[S1][S2]。Table 3 row (E) 中 \"positional embedding instead of sinusoids\" 的 PPL 为 4.92、BLEU 为 25.7，与 base model 几乎一致，作者据此得出 \"nearly identical results to the base model\" 的结论 [S3]。也就是说，实验结果支持选择正弦版本——在效果不打折扣的前提下，还额外保留了上述外推的可能性 [S2][S3]。",
+   "abstained": false,
+   "uncited": false,
+   "citation_pages": [
+    6,
+    6,
+    9
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 22.25
+  },
+  {
+   "id": "q07",
+   "question": "这个模型在中英翻译任务上的 BLEU 分数是多少？",
+   "gold": [],
+   "answer": "**证据不足。**\n\n提供的证据片段中没有任何关于中英（或英中）翻译任务的实验结果，因此无法回答该模型在中英翻译任务上的 BLEU 分数。\n\n具体来说，证据中涉及的翻译任务仅包括：\n\n1. **WMT 2014 English-to-German（英德）翻译**：Transformer (big) 取得 28.4 BLEU，Transformer (base) 为 27.3 BLEU [S1][S2]；\n2. **WMT 2014 English-to-French（英法）翻译**：Table 2 中 Transformer (big) 为 41.8 BLEU [S1][S2]（正文 6.1 节文字中写作 41.0 [S3]，与表格数字存在不一致）；\n3. 此外还有 **English constituency parsing（英语成分句法分析）** 任务，评价指标为 WSJ 23 F1 而非 BLEU [S5][S6]。\n\n**缺少的证据**：若要回答中英翻译任务的 BLEU 分数，需要论文中包含相关实验设置（如数据集、语言方向）及对应结果表格的片段，而当前 6 段证据中均未出现。",
+   "abstained": true,
+   "uncited": false,
+   "citation_pages": [
+    1,
+    8,
+    8,
+    10,
+    9
+   ],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 19.83
+  },
+  {
+   "id": "q08",
+   "question": "训练整个模型一共花了多少美元？",
+   "gold": [],
+   "answer": "当前文档中没有检索到足够证据来回答这个问题。可以换个问法，或确认这篇论文是否讨论了该主题。",
+   "abstained": true,
+   "uncited": false,
+   "citation_pages": [],
+   "invalid": [],
+   "ok": true,
+   "elapsed": 4.81
+  }
+ ]
+}

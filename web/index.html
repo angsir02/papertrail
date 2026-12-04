@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperTrail · 论文研究助手</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- 登录 -->
+<div id="login-view" class="login-wrap hidden">
+  <div class="login-card">
+    <div class="brand">
+      <span class="logo">◈</span>
+      <div>
+        <h1>PaperTrail</h1>
+        <p class="muted">把读过的论文变成可追问的私人知识库</p>
+      </div>
+    </div>
+    <form id="login-form">
+      <label>账号<input id="login-user" value="angsir" autocomplete="username"></label>
+      <label>密码<input id="login-pass" type="password" autocomplete="current-password"></label>
+      <button class="btn primary" type="submit">进入</button>
+      <p id="login-error" class="error"></p>
+    </form>
+  </div>
+</div>
+
+<!-- 主界面 -->
+<div id="app-view" class="app hidden">
+  <header class="topbar">
+    <div class="brand small">
+      <span class="logo">◈</span>
+      <strong>PaperTrail</strong>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="library">论文库</button>
+      <button class="tab" data-tab="cards">知识卡片</button>
+      <button class="tab" data-tab="system">运行状态</button>
+    </nav>
+    <div class="topbar-right">
+      <span id="model-badge" class="pill">…</span>
+      <button id="btn-logout" class="btn ghost small">登出</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- 侧栏 -->
+    <aside class="sidebar">
+      <div class="side-head">
+        <input id="doc-search" class="search" placeholder="搜索标题 / 作者">
+        <button id="btn-import" class="btn ghost tiny" title="从本机 Zotero 库导入 PDF">导入 Zotero</button>
+      </div>
+      <div id="doc-list" class="doc-list"></div>
+      <div class="side-foot">
+        <label class="upload-btn">
+          <input id="file-input" type="file" accept="application/pdf" hidden>
+          <span>＋ 上传 PDF</span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- 主区 -->
+    <main class="main">
+      <!-- 论文库 -->
+      <section id="pane-library">
+        <div id="doc-empty" class="empty">
+          <p class="empty-title">从左边选一篇论文开始</p>
+          <p class="muted">也可以点「导入 Zotero」把本地文献库一次性拉进来</p>
+        </div>
+
+        <div id="doc-detail" class="hidden">
+          <div class="doc-head">
+            <h2 id="doc-title"></h2>
+            <p id="doc-meta" class="muted"></p>
+            <div class="doc-actions">
+              <button id="btn-summary" class="btn small">论文速读</button>
+              <a id="btn-pdf" class="btn small ghost" target="_blank">打开 PDF</a>
+              <button id="btn-delete" class="btn small danger">删除</button>
+            </div>
+          </div>
+
+          <div id="summary-box" class="summary hidden"></div>
+
+          <div id="chat-stream" class="chat-stream"></div>
+
+          <div class="composer">
+            <textarea id="question" rows="2" placeholder="就这篇论文提问，例如：为什么注意力分数要除以 √dk？"></textarea>
+            <div class="composer-foot">
+              <div class="modes">
+                <label><input type="radio" name="mode" value="auto" checked> 自动</label>
+                <label><input type="radio" name="mode" value="dense"> 纯向量</label>
+                <label><input type="radio" name="mode" value="hybrid_rerank"> 混合+精排</label>
+              </div>
+              <button id="btn-ask" class="btn primary">提问</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 知识卡片 -->
+      <section id="pane-cards" class="hidden">
+        <h2 class="pane-title">知识卡片</h2>
+        <p class="muted">在回答下方点「存为卡片」，就能把有价值的一段问答固定下来。</p>
+        <div id="card-list" class="card-list"></div>
+      </section>
+
+      <!-- 运行状态 -->
+      <section id="pane-system" class="hidden">
+        <h2 class="pane-title">运行状态</h2>
+        <div id="health-box" class="health"></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- 引用详情抽屉 -->
+<div id="cite-drawer" class="drawer hidden">
+  <div class="drawer-head">
+    <strong id="drawer-title">来源片段</strong>
+    <button id="drawer-close" class="btn ghost tiny">关闭</button>
+  </div>
+  <div id="drawer-body" class="drawer-body"></div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

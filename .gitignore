@@ -1,0 +1,15 @@
+# 密钥与本地数据不入库
+.env
+storage/
+*.log
+
+# 运行产物
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 说明：eval/report*.json 是有意提交的，它是 README 里那些指标数字的原始证据

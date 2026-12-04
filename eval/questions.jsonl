@@ -1,0 +1,42 @@
+{"id":"q01","doc":"Attention Is All You Need","type":"single","expect_abstain":false,"question":"为什么点积注意力里要把点积除以根号 dk？","anchors":["scale the dot products by","extremely small gradients"]}
+{"id":"q02","doc":"Attention Is All You Need","type":"single","expect_abstain":false,"question":"Transformer base 模型用了多少个注意力头？","anchors":["h = 8 parallel attention layers"]}
+{"id":"q03","doc":"Attention Is All You Need","type":"precise","expect_abstain":false,"question":"Transformer (big) 在 WMT 2014 英德翻译上 BLEU 是多少？","anchors":["28.4"]}
+{"id":"q04","doc":"Attention Is All You Need","type":"precise","expect_abstain":false,"question":"编码器和解码器各堆叠了多少层？","anchors":["N = 6 identical layers"]}
+{"id":"q05","doc":"Attention Is All You Need","type":"single","expect_abstain":false,"question":"训练用了什么优化器和学习率调度策略？","anchors":["warmup_steps","Adam"]}
+{"id":"q06","doc":"Attention Is All You Need","type":"multi","expect_abstain":false,"question":"为什么要加位置编码，又为什么选正弦余弦函数？","anchors":["positional encodings","sinusoidal"]}
+{"id":"q07","doc":"Attention Is All You Need","type":"unanswerable","expect_abstain":true,"question":"这个模型在中英翻译任务上的 BLEU 分数是多少？","anchors":[]}
+{"id":"q08","doc":"Attention Is All You Need","type":"unanswerable","expect_abstain":true,"question":"训练整个模型一共花了多少美元？","anchors":[]}
+
+{"id":"q09","doc":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","type":"multi","expect_abstain":false,"question":"BERT 的两个预训练目标分别是什么？","anchors":["masked language model","next sentence prediction"]}
+{"id":"q10","doc":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","type":"precise","expect_abstain":false,"question":"MLM 预训练时被 mask 的 token 比例是多少？","anchors":["15% of all WordPiece tokens"]}
+{"id":"q11","doc":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","type":"single","expect_abstain":false,"question":"BERT 的输入表示由哪几部分 embedding 相加而成？","anchors":["token, segment, and position embeddings"]}
+{"id":"q12","doc":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","type":"unanswerable","expect_abstain":true,"question":"BERT 在代码生成任务上的 pass@1 是多少？","anchors":[]}
+
+{"id":"q13","doc":"Language Models are Few-Shot Learners","type":"multi","expect_abstain":false,"question":"GPT-3 有多少参数，训练用了多少 token？","anchors":["175 billion","300 billion tokens"]}
+{"id":"q14","doc":"Language Models are Few-Shot Learners","type":"single","expect_abstain":false,"question":"GPT-3 在 TriviaQA 上的少样本表现如何？","anchors":["TriviaQA"]}
+{"id":"q15","doc":"Language Models are Few-Shot Learners","type":"unanswerable","expect_abstain":true,"question":"GPT-3 训练时用了多少张 A100 显卡？","anchors":[]}
+
+{"id":"q16","doc":"LoRA: Low-Rank Adaptation of Large Language Models","type":"multi","expect_abstain":false,"question":"LoRA 的核心思想是什么，它怎么减少可训练参数？","anchors":["rank decomposition matrices"]}
+{"id":"q17","doc":"LoRA: Low-Rank Adaptation of Large Language Models","type":"single","expect_abstain":false,"question":"实验中 LoRA 的秩 r 取多少，对效果有什么影响？","anchors":["r = 1","r = 64"]}
+{"id":"q18","doc":"LoRA: Low-Rank Adaptation of Large Language Models","type":"precise","expect_abstain":false,"question":"相比全量微调，LoRA 把显存需求降低了多少？","anchors":["GPU memory requirement by 3 times"]}
+{"id":"q19","doc":"LoRA: Low-Rank Adaptation of Large Language Models","type":"unanswerable","expect_abstain":true,"question":"LoRA 在图像分割任务上的 mIoU 提升多少？","anchors":[]}
+
+{"id":"q20","doc":"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","type":"multi","expect_abstain":false,"question":"RAG 由哪两个组件构成，它们怎么配合？","anchors":["retriever","generator"]}
+{"id":"q21","doc":"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","type":"precise","expect_abstain":false,"question":"RAG-Sequence 和 RAG-Token 的区别是什么？","anchors":["RAG-Sequence","RAG-Token"]}
+{"id":"q22","doc":"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","type":"single","expect_abstain":false,"question":"RAG 在 Natural Questions 上取得什么结果？","anchors":["Natural Questions"]}
+
+{"id":"q23","doc":"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models","type":"multi","expect_abstain":false,"question":"思维链提示是什么，在哪个基准上提升了效果？","anchors":["chain-of-thought","GSM8K"]}
+{"id":"q24","doc":"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models","type":"precise","expect_abstain":false,"question":"CoT 在哪个模型规模上才开始显现效果？","anchors":["100B","540B"]}
+{"id":"q25","doc":"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models","type":"unanswerable","expect_abstain":true,"question":"CoT 在语音识别任务上的词错误率降低多少？","anchors":[]}
+
+{"id":"q26","doc":"ReAct: Synergizing Reasoning and Acting in Language Models","type":"multi","expect_abstain":false,"question":"ReAct 怎么把推理和行动结合起来？","anchors":["Thought","Action"]}
+{"id":"q27","doc":"ReAct: Synergizing Reasoning and Acting in Language Models","type":"precise","expect_abstain":false,"question":"ReAct 在哪些任务上做了评测？","anchors":["HotpotQA","ALFWorld"]}
+{"id":"q28","doc":"ReAct: Synergizing Reasoning and Acting in Language Models","type":"unanswerable","expect_abstain":true,"question":"ReAct 训练时用了多少张 TPU？","anchors":[]}
+
+{"id":"q29","doc":"QLoRA: Efficient Finetuning of Quantized LLMs","type":"multi","expect_abstain":false,"question":"QLoRA 的三个关键创新是什么？","anchors":["4-bit NormalFloat","Double Quantization","Paged Optimizers"]}
+{"id":"q30","doc":"QLoRA: Efficient Finetuning of Quantized LLMs","type":"single","expect_abstain":false,"question":"Guanaco 模型的表现如何？","anchors":["Guanaco"]}
+
+{"id":"q31","doc":"Retrieval-Augmented Generation for Large Language Models: A Survey","type":"multi","expect_abstain":false,"question":"这篇综述把 RAG 的发展分成哪几个范式？","anchors":["Naive RAG","Advanced RAG","Modular RAG"]}
+{"id":"q32","doc":"Mixtral of Experts","type":"single","expect_abstain":false,"question":"Mixtral 每个 token 激活多少参数？","anchors":["13B","47B"]}
+{"id":"q33","doc":"Toolformer: Language Models Can Teach Themselves to Use Tools","type":"single","expect_abstain":false,"question":"Toolformer 让模型学会使用哪几类工具？","anchors":["question answering","calculator"]}
+{"id":"q34","doc":"Tree of Thoughts: Deliberate Problem Solving with Large Language Models","type":"multi","expect_abstain":false,"question":"思维树方法相比思维链做了什么改进？","anchors":["tree of thoughts","lookahead"]}
